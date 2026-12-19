@@ -2,7 +2,7 @@
   {
     "pass": 1,
     "output": {
-      "risk_score": 0.588,
+      "risk_score": 0.587,
       "reasoning": "Base heuristic from age=55, BMI=32, HR=82, var=0.15",
       "features_used": [
         "age",
@@ -15,8 +15,8 @@
     "verification": {
       "passed": true,
       "critique": "All criteria met: valid range and consistent with heuristics",
-      "score": 0.588
+      "score": 0.587
     },
-    "timestamp": "2026-12-18T05:58:31.755556"
+    "timestamp": "2026-12-19T05:47:22.531653"
   }
 ]
